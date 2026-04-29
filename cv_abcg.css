@@ -1,0 +1,15 @@
+h1{
+    color: rgb(233, 150, 42);
+    text-shadow: 1px 1px 0px rgb(107, 51, 51);
+}
+h2{
+    color:rgb(107, 51, 51);
+}
+body{
+    background-color: rgb(255, 233, 186);
+}
+.date{
+    text-align: right;
+    padding: 10px 100px;
+    font-style: italic;
+}
